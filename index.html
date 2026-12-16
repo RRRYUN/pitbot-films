@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PITBOT 영상</title>
+<meta name="description" content="졸업전시 PITBOT의 제품과 앱을 설명하려고 만든 영상 16편">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PITBOT 영상">
+<meta property="og:description" content="졸업전시 PITBOT의 제품과 앱을 설명하려고 만든 영상 16편">
+<meta property="og:image" content="https://rrryun.github.io/pitbot-films/poster/og.jpg">
+<meta property="og:url" content="https://rrryun.github.io/pitbot-films/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 88'%3E%3Cg fill='%23FF6B12' transform='translate(0 22)'%3E%3Cpath d='M0.34 27.43L19.57 8.2C19.78 7.99 20.08 7.86 20.39 7.86H30.2C30.51 7.86 30.8 7.74 31.02 7.52L38.2 0.34C38.42 0.12 38.72 0 39.03 0H54.37C54.68 0 54.98 0.12 55.2 0.34L86.94 32.09C87.67 32.82 87.15 34.07 86.12 34.07H74.56C74.25 34.07 73.95 34.2 73.73 34.42L64.22 43.93C64 44.14 63.71 44.27 63.4 44.27H1.17C0.13 44.27 -0.39 43.01 0.34 42.28L8.21 34.42C8.43 34.2 8.72 34.07 9.03 34.07H69.22C70.26 34.07 70.78 32.82 70.05 32.09L41.41 3.44C40.95 2.99 40.21 2.99 39.76 3.44L14.13 29.07C13.91 29.29 13.62 29.41 13.31 29.41H1.17C0.13 29.41 -0.39 28.16 0.34 27.43Z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preload" href="font/Pretendard.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"GSF";src:url("font/GoogleSansFlex.woff2") format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0020-007E}
+@font-face{font-family:"PV";src:url("font/Pretendard.woff2") format("woff2");font-weight:45 920;font-display:swap}
+:root{--ink:#16181d;--body:#3f444d;--sub:#6b7280;--line:#e4e7ec;--or:#ff6b12}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+html:has(dialog[open]){overflow:hidden}
+body{font-family:"GSF","PV","Pretendard","Apple SD Gothic Neo",sans-serif;color:var(--ink);background:#fff;word-break:keep-all;overflow-wrap:break-word;line-height:1.6;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+a{color:inherit;text-decoration:none}
+p{text-wrap:pretty}
+:focus-visible{outline:3px solid var(--or);outline-offset:4px;border-radius:6px}
+html:not(.kb) :focus-visible{outline:none}
+.w{width:min(1280px,100% - 80px);margin-inline:auto}
+
+.bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid transparent;transition:border-color .2s}
+.bar.on{border-color:var(--line)}
+.bar .w{height:64px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px;color:var(--or)}
+.logo svg{display:block}
+.logo .s{width:37px;height:19px}.logo .m{width:103px;height:16px;color:var(--ink)}
+.bar nav{display:flex;gap:32px;font-size:16px;font-weight:500;color:var(--body)}
+.bar nav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px;text-decoration-color:var(--or)}
+
+.lead{padding:72px 0 48px;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end}
+h1{font-size:72px;line-height:1.16;font-weight:700;letter-spacing:-.035em}
+.lead p{font-size:19px;color:var(--body)}
+
+section{margin-top:136px}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end;margin-bottom:32px}
+h2{font-size:40px;line-height:1.25;font-weight:700;letter-spacing:-.03em}
+.head p{font-size:19px;color:var(--body)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:64px 24px}
+figure{min-width:0}
+.full{grid-column:1/-1}
+.v{position:relative;display:block;width:100%;overflow:hidden;border-radius:12px;background:#eef0f1;aspect-ratio:16/9}
+.v.sq{aspect-ratio:1}
+.v.wide{aspect-ratio:320/137}
+.v::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(22,24,29,.07);pointer-events:none}
+.v video{display:block;width:100%;height:100%;object-fit:cover}
+.v .go{position:absolute;left:50%;top:50%;width:88px;height:88px;margin:-44px 0 0 -44px;border-radius:50%;background:#fff;color:var(--ink);display:none;place-items:center;box-shadow:0 4px 24px rgba(0,0,0,.18)}
+.v .go svg{width:30px;height:34px;margin-left:6px}
+.film .go,.v.still .go{display:grid}
+.film .go{left:50.6%;top:36.7%}
+.film.run .go{display:none}
+.v .zoom{position:absolute;right:16px;bottom:16px;width:44px;height:44px;border-radius:50%;background:#fff;display:grid;place-items:center;opacity:0;transition:opacity .18s;box-shadow:0 2px 12px rgba(0,0,0,.16)}
+.v .zoom svg{width:18px;height:18px}
+@media(hover:hover){.v:hover .zoom{opacity:1}}
+.v:focus-visible .zoom{opacity:1}
+.v.still .zoom{display:none}
+figcaption{padding-top:18px;display:grid;grid-template-columns:1fr auto;gap:4px 16px;align-items:baseline}
+figcaption h3{font-size:22px;line-height:1.4;font-weight:700;letter-spacing:-.02em}
+figcaption time{font-size:16px;color:var(--sub);font-variant-numeric:tabular-nums}
+figcaption p{grid-column:1/-1;font-size:17px;color:var(--body)}
+
+footer{margin-top:136px;border-top:1px solid var(--line);padding:32px 0 72px}
+footer p{font-size:16px;color:var(--sub);max-width:44em}
+
+dialog{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;border:0;padding:0;background:#101114;color:#fff}
+dialog::backdrop{background:#101114}
+.in{height:100%;display:grid;grid-template-rows:72px minmax(0,1fr) auto;padding:0 24px}
+.top{display:flex;align-items:center;justify-content:flex-end;gap:8px}
+.ib{width:48px;height:48px;border-radius:50%;display:grid;place-items:center}
+.ib:hover{background:rgba(255,255,255,.12)}
+.ib svg{width:24px;height:24px}
+.stage{position:relative;min-height:0}
+.stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#101114}
+.cap{padding:20px 0 max(32px,env(safe-area-inset-bottom));width:min(1120px,100%);margin-inline:auto;text-align:center}
+.cap h3{font-size:20px;font-weight:700;letter-spacing:-.02em}
+.cap p{font-size:16px;color:#c3c8d0;margin-top:4px}
+
+@media(max-width:860px){
+ .w{width:calc(100% - 40px)}
+ .bar .w{height:56px}.logo .m{display:none}.bar nav{gap:20px;font-size:15px}
+ html{scroll-padding-top:72px}
+ .lead,.head{grid-template-columns:1fr;gap:16px}
+ .lead{padding:40px 0 32px}
+ h1{font-size:44px}h2{font-size:30px}
+ .lead p,.head p{font-size:17px}
+ section{margin-top:96px}
+ .grid{grid-template-columns:1fr;gap:48px}
+ .v{border-radius:10px}
+ .v .go{width:56px;height:56px;margin:-28px 0 0 -28px}.v .go svg{width:19px;height:22px;margin-left:4px}
+ figcaption{padding-top:14px}figcaption h3{font-size:19px}figcaption p{font-size:16px}figcaption time{font-size:15px}
+ footer{margin-top:96px}
+ .in{padding:0}.top{padding-right:8px}.cap{padding-inline:20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.v .zoom,.bar{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="sym" viewBox="0 0 88 45"><path fill="currentColor" d="M0.343638 27.4258L19.565 8.20448C19.7834 7.98601 20.0798 7.86328 20.3887 7.86328H30.1992C30.5082 7.86328 30.8045 7.74054 31.023 7.52208L38.2039 0.3412C38.4223 0.122733 38.7186 0 39.0276 0H54.3715C54.6805 0 54.9768 0.122732 55.1953 0.341199L86.9396 32.0855C87.6735 32.8194 87.1537 34.0742 86.1159 34.0742H74.5579C74.249 34.0742 73.9527 34.1969 73.7342 34.4154L64.2235 43.9261C64.005 44.1446 63.7087 44.2673 63.3997 44.2673H1.16737C0.129528 44.2673 -0.390227 43.0125 0.343638 42.2787L8.20691 34.4154C8.42538 34.1969 8.72169 34.0742 9.03064 34.0742H69.2244C70.2622 34.0742 70.782 32.8194 70.0481 32.0855L41.4074 3.44482C40.9525 2.98989 40.2149 2.98989 39.76 3.44482L14.1315 29.0733C13.913 29.2917 13.6167 29.4145 13.3078 29.4145H1.16737C0.129528 29.4145 -0.390226 28.1597 0.343638 27.4258Z"/></symbol>
+<symbol id="wm" viewBox="0 0 205 32"><g fill="currentColor"><path d="M182.641 31.971V6.85092H169.167V0H204.336V6.85092H190.862V31.971H182.641Z"/><path d="M127.519 25.3484V6.62256C127.519 2.64902 130.168 0 134.141 0H160.815C164.788 0 167.437 2.64902 167.437 6.62256V25.3484C167.437 29.3219 164.788 31.971 160.815 31.971H134.141C130.168 31.971 127.519 29.3219 127.519 25.3484ZM136.928 25.12H158.029C158.759 25.12 159.216 24.6633 159.216 23.9325V8.03841C159.216 7.30765 158.759 6.85092 158.029 6.85092H136.928C136.197 6.85092 135.74 7.30765 135.74 8.03841V23.9325C135.74 24.6633 136.197 25.12 136.928 25.12Z"/><path d="M87.6157 31.971V12.56H112.965C113.695 12.56 114.152 12.1033 114.152 11.3725V8.03841C114.152 7.30765 113.695 6.85092 112.965 6.85092H87.6157V0H115.842C119.77 0 122.373 2.60335 122.373 6.53121V13.1994C124.52 14.2042 125.799 16.3052 125.799 19.0912V25.4397C125.799 29.3676 123.195 31.971 119.267 31.971H87.6157ZM116.39 25.12C117.121 25.12 117.578 24.6633 117.578 23.9325V20.5984C117.578 19.8677 117.121 19.4109 116.39 19.4109H95.837V25.12H116.39Z"/><path d="M64.1954 31.971V6.85092H50.7217V0H85.8903V6.85092H72.4166V31.971H64.1954Z"/><path d="M40.7734 31.971V0H48.9947V31.971H40.7734Z"/><path d="M39.0509 12.7884C39.0509 16.7619 36.4018 19.4109 32.4282 19.4109H8.22123V31.971H0V12.56H29.6421C30.3729 12.56 30.8296 12.1033 30.8296 11.3725V8.03841C30.8296 7.30765 30.3729 6.85092 29.6421 6.85092H0V0H32.4282C36.4018 0 39.0509 2.64902 39.0509 6.62256V12.7884Z"/></g></symbol>
+<symbol id="play" viewBox="0 0 30 34"><path fill="currentColor" d="M2.6.4 28.6 15.3a2 2 0 0 1 0 3.4L2.6 33.6A1.8 1.8 0 0 1 0 32V2A1.8 1.8 0 0 1 2.6.4Z"/></symbol>
+<symbol id="zoom" viewBox="0 0 18 18"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M11 2h5v5M7 16H2v-5M16 2l-6 6M2 16l6-6"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M5 5l14 14M19 5 5 19"/></symbol>
+<symbol id="l" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m15 4-8 8 8 8"/></symbol>
+<symbol id="r" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m9 4 8 8-8 8"/></symbol>
+</defs></svg>
+
+<header class="bar" id="bar"><div class="w">
+ <a class="logo" href="#top" aria-label="PITBOT 영상 맨 위로"><svg class="s"><use href="#sym"/></svg><svg class="m"><use href="#wm"/></svg></a>
+ <nav aria-label="바로 가기"><a href="#loop">LOOP 앱</a><a href="#device">PIT과 POD</a><a href="#brand">브랜드</a></nav>
+</div></header>
+
+<main class="w" id="top">
+ <div class="lead">
+  <h1>PITBOT 영상</h1>
+  <p>PITBOT은 자세를 보는 로봇 PIT, 진동으로 알려 주는 칩 POD, 기록과 루틴을 잇는 앱 LOOP로 이루어진 운동 코칭 서비스입니다. 졸업전시에서 제품과 앱을 설명하려고 만든 영상 16편을 모았습니다.</p>
+ </div>
+
+ <figure id="brand-film">
+  <div class="v film"><video playsinline preload="none" poster="poster/brand-film.jpg"></video><button class="go" aria-label="브랜드 필름 재생"><svg><use href="#play"/></svg></button></div>
+  <figcaption><h3>브랜드 필름</h3><time datetime="PT2M17S">2:17</time><p>혼자 운동하며 자세가 맞는지 모르던 사람이 코칭을 받고, 그 기록을 루틴으로 나누기까지를 담았습니다. 소리가 함께 나옵니다.</p></figcaption>
+ </figure>
+
+ <section id="loop">
+  <div class="head"><h2>LOOP 앱</h2><p>운동을 시작하기 전부터 내 루틴이 팔리는 데까지, 앱을 쓰는 순서대로 모았습니다.</p></div>
+  <div class="grid" data-list='[
+   ["app-00-intro","full","앱 소개","0:21","홈 화면에서 앱을 누르면 루틴 마켓, 홈, 운동 분석 화면이 펼쳐집니다.",8.0],
+   ["app-01-health","sq","몸 상태와 식단 기록","0:31","PIT에 올라서서 잰 체성분이 앱으로 넘어옵니다. 음식을 찍으면 오늘 식단에 더해집니다.",1.2],
+   ["app-02-find","sq","루틴 찾기","0:24","내 체형과 비슷한 사람의 루틴만 걸러 보고, 구독한 뒤 강도를 내 몸에 맞춥니다.",4.2],
+   ["app-02-adjust","","컨디션에 맞춰 바꾸기","0:33","오늘 컨디션을 고르면 루틴이 바뀝니다. 동작마다 쓰는 근육은 3D로 돌려 봅니다.",16.67],
+   ["app-03-report","","운동 리포트","1:16","운동이 끝나면 하루, 한 주, 한 달 단위로 잘한 점과 다음에 바꿀 점을 보여 줍니다.",49.2],
+   ["app-04-review","","변화를 붙인 후기","0:24","별점과 글에 실제 운동 기록을 붙여 올리고 포인트를 받습니다.",23.0],
+   ["app-05-register","","루틴 등록","0:36","90일 운동 기록이 루틴 초안으로 채워집니다. 시범은 실제 영상과 3D 아바타 중에 고릅니다.",19.33],
+   ["app-06-share","full","루틴 공유","0:25","올린 루틴이 다른 나라 사람에게 이어지고 수익이 쌓이는 모습을 지도로 그렸습니다.",12.5]]'></div>
+ </section>
+
+ <section id="device">
+  <div class="head"><h2>PIT과 POD</h2><p>PIT은 곁에서 자세를 보는 로봇이고, POD는 옷에 끼우면 진동으로 알려 주는 칩입니다.</p></div>
+  <div class="grid" data-list='[
+   ["product-pit","sq","PIT","0:12","윗면 화면과 카메라, 바퀴를 차례로 가까이 봅니다.",3.42],
+   ["product-pod","sq","POD","0:12","PIT에서 꺼낸 POD를 옷에 끼우면 불이 켜집니다.",7.2],
+   ["coach-squat","","스쿼트 코칭","0:17","스쿼트를 하는 동안 PIT 화면이 자세를 따라가며 고칠 곳을 알려 줍니다.",6.8],
+   ["coach-beach","","실시간 자세 분석","0:20","몸이 기울면 목소리와 진동으로 알려 줍니다. 스톡 영상에 PIT과 POD를 합성했습니다.",13.4]]'></div>
+ </section>
+
+ <section id="brand">
+  <div class="head"><h2>브랜드</h2><p>PITBOT을 만든 이유와 로고, 색을 소개합니다.</p></div>
+  <div class="grid" data-list='[
+   ["story-background","","만든 이유","0:13","다이어트 실패, 자세에 대한 확신 부족, 운동 중 부상을 차례로 보여 주고 질문을 던집니다.",2.42],
+   ["brand-system","","로고와 색","0:18","운동 기구에서 시작해 로고와 네 가지 색으로 이어집니다.",9.6],
+   ["story-type","full wide","소개 문장","0:12","어떤 운동을 할지 고민하는 순간부터 확신이 들 때까지 함께한다는 문장입니다.",7.0]]'></div>
+ </section>
+</main>
+
+<footer><div class="w"><p>영상 속 제품과 앱은 팀이 함께 디자인했고, 영상은 제가 만들었습니다. 화면에 나오는 이용자 수와 금액은 예시입니다. 사람이 나오는 장면 일부에는 생성형 AI와 스톡 영상을 썼습니다.</p></div></footer>
+
+<dialog id="box" aria-label="크게 보기"><div class="in">
+ <div class="top"><button class="ib" id="pv" aria-label="이전 영상"><svg><use href="#l"/></svg></button><button class="ib" id="nx" aria-label="다음 영상"><svg><use href="#r"/></svg></button><button class="ib" id="cl" aria-label="닫기" autofocus><svg><use href="#x"/></svg></button></div>
+ <div class="stage"><video id="bv" controls playsinline loop></video></div>
+ <div class="cap"><h3 id="bt"></h3><p id="bd"></p></div>
+</div></dialog>
+
+<script>
+(function(){
+var calm=matchMedia('(prefers-reduced-motion:reduce)').matches||(navigator.connection&&navigator.connection.saveData);
+var all=[];
+document.querySelectorAll('[data-list]').forEach(function(g){
+  JSON.parse(g.getAttribute('data-list')).forEach(function(r){
+    var f=document.createElement('figure'),id=r[0],c=r[1],s=r[3].split(':');
+    f.id=id;if(/full/.test(c))f.className='full';
+    f.innerHTML='<button class="v '+(/sq/.test(c)?'sq':/wide/.test(c)?'wide':'')+'"><video muted loop playsinline preload="none" tabindex="-1" poster="poster/'+id+'.jpg"></video><span class="go"><svg><use href="#play"/></svg></span><span class="zoom"><svg><use href="#zoom"/></svg></span></button><figcaption><h3></h3><time></time><p></p></figcaption>';
+    f.querySelector('h3').textContent=r[2];f.querySelector('p').textContent=r[4];
+    var t=f.querySelector('time');t.textContent=r[3];t.dateTime='PT'+(+s[0])+'M'+(+s[1])+'S';
+    var b=f.querySelector('button'),v=f.querySelector('video');v.muted=true;
+    b.setAttribute('aria-label',r[2]+' 크게 보기');
+    var k=all.length;all.push({id:id,t:r[2],d:r[4],p:r[5]||0,v:v,b:b});
+    b.addEventListener('click',function(){open(k)});
+    if(calm)b.classList.add('still');
+    g.appendChild(f);
+  });
+});
+function load(a){var v=a.v;if(v.getAttribute('src'))return;v.addEventListener('loadedmetadata',function(){v.currentTime=a.p},{once:true});v.preload='auto';v.src='video/preview/'+a.id+'.mp4'}
+var box=document.getElementById('box'),bv=document.getElementById('bv'),now=-1;
+if(!calm&&'IntersectionObserver' in window){
+  var near=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var a=all[+e.target.dataset.k];load(a);near.unobserve(e.target)}})},{rootMargin:'500px 0px'});
+  var see=new IntersectionObserver(function(es){es.forEach(function(e){var a=all[+e.target.dataset.k];a.on=e.intersectionRatio>=.5;sync(a)})},{threshold:[0,.5]});
+  all.forEach(function(a,k){a.b.dataset.k=k;near.observe(a.b);see.observe(a.b)});
+}
+function sync(a){
+  if(a.on&&!box.open&&!document.hidden){load(a);var p=a.v.play();if(p&&p.catch)p.then(function(){a.b.classList.remove('still')}).catch(function(e){if(e.name==='NotAllowedError')a.b.classList.add('still')})}
+  else a.v.pause();
+}
+document.addEventListener('visibilitychange',function(){if(!calm)all.forEach(sync)});
+function open(k){
+  now=(k+all.length)%all.length;var a=all[now];
+  if(!box.open)box.showModal();
+  all.forEach(function(x){x.v.pause()});film.pause();
+  document.getElementById('bt').textContent=a.t;document.getElementById('bd').textContent=a.d;
+  bv.poster='poster/'+a.id+'.jpg';bv.src='video/'+a.id+'.mp4';
+  var p=bv.play();if(p&&p.catch)p.catch(function(){});
+}
+document.getElementById('pv').onclick=function(){open(now-1)};
+document.getElementById('nx').onclick=function(){open(now+1)};
+document.getElementById('cl').onclick=function(){box.close()};
+box.addEventListener('close',function(){bv.pause();bv.removeAttribute('src');bv.load();if(!calm)all.forEach(sync)});
+box.addEventListener('click',function(e){if(e.target.classList.contains('stage')||e.target===box)box.close()});
+box.addEventListener('keydown',function(e){if(e.target===bv)return;if(e.key==='ArrowLeft')open(now-1);if(e.key==='ArrowRight')open(now+1)});
+var fw=document.querySelector('.film'),film=fw.querySelector('video');
+fw.querySelector('.go').onclick=function(){film.src='video/brand-film.mp4';film.controls=true;fw.classList.add('run');var p=film.play();if(p&&p.catch)p.catch(function(){});film.focus()};
+addEventListener('keydown',function(e){if(e.key==='Tab'||e.key.indexOf('Arrow')===0)document.documentElement.classList.add('kb')});
+var bar=document.getElementById('bar');addEventListener('scroll',function(){bar.classList.toggle('on',scrollY>8)},{passive:true});
+if(location.hash.length>1){var el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}
+})();
+</script>
+</body>
+</html>
