@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PITBOT 영상</title>
-<meta name="description" content="졸업전시 PITBOT의 제품과 앱을 설명하려고 만든 영상 17편">
+<meta name="description" content="운동 코칭 서비스 PITBOT의 이용 과정과 기기, 앱 화면을 소개하는 영상 17편">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:title" content="PITBOT 영상">
-<meta property="og:description" content="졸업전시 PITBOT의 제품과 앱을 설명하려고 만든 영상 17편">
+<meta property="og:description" content="운동 코칭 서비스 PITBOT의 이용 과정과 기기, 앱 화면을 소개하는 영상 17편">
 <meta property="og:image" content="https://rrryun.github.io/pitbot-films/poster/og.jpg">
 <meta property="og:url" content="https://rrryun.github.io/pitbot-films/">
 <meta name="twitter:card" content="summary_large_image">
@@ -74,12 +74,13 @@ figure{min-width:0}
 .v.still .zoom{display:none}
 figcaption{padding-top:18px;display:grid;grid-template-columns:1fr auto;gap:4px 16px;align-items:baseline}
 figcaption h3{font-size:22px;line-height:1.4;font-weight:700;letter-spacing:-.02em}
-figcaption time{font-size:16px;color:var(--sub);font-variant-numeric:tabular-nums}
+figcaption .mt{font-size:16px;color:var(--sub);font-variant-numeric:tabular-nums;text-align:right}
 figcaption p{grid-column:1/-1;font-size:17px;color:var(--body)}
 
 .guide{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto 1fr;gap:40px 24px}
 .guide .say{max-width:628px}
 .guide .say p{font-size:19px;color:var(--body);margin-top:16px}
+.guide .say .gm{font-size:16px;color:var(--sub);margin-top:12px;font-variant-numeric:tabular-nums}
 .v.tall{aspect-ratio:9/16;grid-column:2;grid-row:1/3;width:clamp(320px,calc((100vh - 112px)*.5625),460px)}
 .steps{list-style:none;padding:0;max-width:628px;align-self:end;border-bottom:1px solid var(--line)}
 .steps button{display:grid;grid-template-columns:64px 1fr;width:100%;text-align:left;padding:16px 0;border-top:1px solid var(--line);font-size:17px;font-weight:500;line-height:1.5}
@@ -116,9 +117,10 @@ dialog::backdrop{background:#101114}
  .grid{grid-template-columns:1fr;gap:48px}
  .v{border-radius:10px}
  .v .go{width:56px;height:56px;margin:-28px 0 0 -28px}.v .go svg{width:19px;height:22px;margin-left:4px}
- figcaption{padding-top:14px}figcaption h3{font-size:19px}figcaption p{font-size:16px}figcaption time{font-size:15px}
+ figcaption{padding-top:14px}figcaption h3{font-size:19px}figcaption p{font-size:16px}figcaption .mt{font-size:15px}
+ html[lang=en] figcaption{grid-template-columns:1fr}html[lang=en] figcaption .mt{text-align:left}
  .guide{grid-template-columns:1fr;grid-template-rows:none;gap:24px}
- .guide .say p{font-size:17px;margin-top:12px}
+ .guide .say p{font-size:17px;margin-top:12px}.guide .say .gm{font-size:15px;margin-top:8px}
  .v.tall{grid-column:1;grid-row:auto;width:100%}
  .steps button{grid-template-columns:52px 1fr;padding:14px 0;font-size:16px}
  footer{margin-top:96px}
@@ -149,60 +151,60 @@ dialog::backdrop{background:#101114}
  <div class="lead">
   <div class="lang ld" role="group" aria-label="언어 · Language"><button type="button" data-l="ko" aria-pressed="true" lang="ko">KO</button><button type="button" data-l="en" aria-pressed="false" lang="en">EN</button></div>
   <h1 data-k="h1">PITBOT 영상</h1>
-  <p data-k="lead">PITBOT은 자세를 보는 로봇 PIT, 진동으로 알려 주는 칩 POD, 기록과 루틴을 잇는 앱 LOOP로 이루어진 운동 코칭 서비스입니다. 졸업전시에서 제품과 앱을 설명하려고 만든 영상 17편을 모았습니다.</p>
+  <p data-k="lead">PITBOT은 자세와 반복 횟수를 보고 코칭하는 로봇 PIT, 근활성 신호를 재고 진동으로 알려주는 웨어러블 센서 POD, 운동 기록을 분석하고 루틴으로 올리는 앱 LOOP로 이루어진 운동 코칭 서비스입니다. 구독자는 모든 루틴을 추가 비용 없이 쓰고, 구독료 일부는 구독자가 각 루틴으로 운동을 마친 횟수에 따라 등록자에게 나눠줍니다. 졸업전시를 위해 만든 영상 17편을 모았습니다.</p>
  </div>
 
  <figure id="brand-film">
   <div class="v film"><video playsinline preload="none" poster="poster/brand-film.jpg"></video><button class="go" aria-label="브랜드 필름 재생" data-k="a:playfilm"><svg><use href="#play"/></svg></button></div>
-  <figcaption><h3 data-k="film_t">브랜드 필름</h3><time datetime="PT2M17S">2:17</time><p data-k="film_d">혼자 운동하며 자세가 맞는지 모르던 사람이 코칭을 받고, 그 기록을 루틴으로 나누기까지를 담았습니다. 소리가 함께 나옵니다.</p></figcaption>
+  <figcaption><h3 data-k="film_t">브랜드 필름</h3><span class="mt"><time datetime="PT2M17S">2:17</time><span data-k="film_m"> · 소리 있음</span></span><p data-k="film_d">혼자 운동하며 자세가 맞는지 모르던 사람이 PIT과 POD의 코칭을 받고, 쌓인 기록을 다른 사람이 따라 할 수 있는 루틴으로 올리기까지를 담았습니다. 구독자가 그 루틴으로 운동을 마칠 때마다 구독료 일부가 등록자의 수익으로 쌓입니다. 영상 속 수익 금액은 예시입니다.</p></figcaption>
  </figure>
 
  <section id="device-guide" class="guide">
-  <div class="say"><h2 data-k="guide_t">작동 설명</h2><p data-k="guide_d">앱에서 루틴을 고르고 PIT과 운동한 뒤 리포트를 받기까지, 쓰는 순서대로 담았습니다. 전시장 세로 TV에 맞춰 만든 2분 38초 영상이고 소리가 함께 나옵니다.</p></div>
+  <div class="say"><h2 data-k="guide_t">작동 설명</h2><p data-k="guide_d">앱에서 루틴을 고르고, PIT과 POD을 준비해 코칭을 받으며 운동한 뒤, 리포트를 확인하기까지 이용 순서대로 담았습니다.</p><p class="gm" data-k="guide_m">2:38 · 세로형 · 소리 있음</p></div>
   <button class="v tall" aria-label="작동 설명 크게 보기" data-k="a:guide_zoom"><video muted loop playsinline preload="none" tabindex="-1" poster="poster/device-guide.jpg"></video><span class="go"><svg><use href="#play"/></svg></span><span class="zoom"><svg><use href="#zoom"/></svg></span></button>
   <ol class="steps">
-   <li><button data-t="5.96"><span>0:06</span><b data-k="step1">앱에서 루틴을 고르고 내 몸에 맞춥니다</b></button></li>
-   <li><button data-t="40.25"><span>0:40</span><b data-k="step2">PIT이 다가와 얼굴을 알아봅니다</b></button></li>
-   <li><button data-t="61.96"><span>1:02</span><b data-k="step3">POD를 꺼내 허리와 허벅지에 찹니다</b></button></li>
-   <li><button data-t="70.55"><span>1:10</span><b data-k="step4">오늘 할 운동의 강도를 정합니다</b></button></li>
-   <li><button data-t="100.84"><span>1:41</span><b data-k="step5">허리가 꺾이면 말과 진동으로 알려 줍니다</b></button></li>
-   <li><button data-t="113.96"><span>1:54</span><b data-k="step6">쉬는 동안 힘들었다고 답하면 강도를 낮춥니다</b></button></li>
-   <li><button data-t="130.55"><span>2:11</span><b data-k="step7">운동을 마치면 리포트를 앱으로 보냅니다</b></button></li>
+   <li><button data-t="5.96"><span>0:06</span><b data-k="step1">몸 상태와 운동 경험을 입력해 루틴을 고르고, 쉬는 시간과 주의 부위를 조정합니다</b></button></li>
+   <li><button data-t="40.25"><span>0:40</span><b data-k="step2">PIT이 다가와 얼굴을 인식하고 사용자를 확인합니다</b></button></li>
+   <li><button data-t="61.96"><span>1:02</span><b data-k="step3">PIT에서 꺼낸 POD을 WEAR에 끼워 허리와 허벅지에 찹니다</b></button></li>
+   <li><button data-t="70.55"><span>1:10</span><b data-k="step4">PIT 화면에서 오늘 컨디션에 맞는 운동 강도를 고릅니다</b></button></li>
+   <li><button data-t="100.84"><span>1:41</span><b data-k="step5">허리가 과하게 꺾이면 PIT의 음성과 POD의 진동으로 알려줍니다</b></button></li>
+   <li><button data-t="113.96"><span>1:54</span><b data-k="step6">쉬는 동안 힘들었다고 말하면 남은 운동의 강도를 한 단계 낮추고 쉬는 시간을 늘립니다</b></button></li>
+   <li><button data-t="130.55"><span>2:11</span><b data-k="step7">운동을 마치면 리포트가 LOOP로 전송되고, 앱에서 확인합니다</b></button></li>
   </ol>
  </section>
 
  <section id="loop">
-  <div class="head"><h2 data-k="loop_t">LOOP 앱</h2><p data-k="loop_d">운동을 시작하기 전부터 내 루틴이 팔리는 데까지, 앱을 쓰는 순서대로 모았습니다.</p></div>
+  <div class="head"><h2 data-k="loop_t">LOOP 앱</h2><p data-k="loop_d">운동을 준비하고 기록하고 분석하는 화면부터, 쌓인 기록을 루틴으로 올리고 그 루틴이 쓰인 만큼 수익을 받는 화면까지 앱을 쓰는 순서대로 모았습니다.</p></div>
   <div class="grid" data-list='[
-   ["app-00-intro","full","앱 소개","0:21","홈 화면에서 앱을 누르면 루틴 마켓, 홈, 운동 분석 화면이 펼쳐집니다.",8.0],
-   ["app-01-health","sq","몸 상태와 식단 기록","0:31","PIT에 올라서서 잰 체성분이 앱으로 넘어옵니다. 음식을 찍으면 오늘 식단에 더해집니다.",1.2],
-   ["app-02-find","sq","루틴 찾기","0:24","내 체형과 비슷한 사람의 루틴만 걸러 보고, 구독한 뒤 강도를 내 몸에 맞춥니다.",4.2],
-   ["app-02-adjust","","컨디션에 맞춰 바꾸기","0:33","오늘 컨디션을 고르면 루틴이 바뀝니다. 동작마다 쓰는 근육은 3D로 돌려 봅니다.",16.67],
-   ["app-03-report","","운동 리포트","1:16","운동이 끝나면 하루, 한 주, 한 달 단위로 잘한 점과 다음에 바꿀 점을 보여 줍니다.",49.2],
-   ["app-04-review","","변화를 붙인 후기","0:24","별점과 글에 실제 운동 기록을 붙여 올리고 포인트를 받습니다.",23.0],
-   ["app-05-register","","루틴 등록","0:36","90일 운동 기록이 루틴 초안으로 채워집니다. 시범은 실제 영상과 3D 아바타 중에 고릅니다.",19.33],
-   ["app-06-share","full","루틴 공유","0:25","올린 루틴이 다른 나라 사람에게 이어지고 수익이 쌓이는 모습을 지도로 그렸습니다.",12.5]]'></div>
+   ["app-00-intro", "full", "앱 소개", "0:21", "LOOP의 주요 화면인 루틴 마켓, 홈, 운동 분석을 차례로 보여줍니다.", 8.0],
+   ["app-01-health", "sq", "몸 상태와 식단 기록", "0:31", "PIT에 올라서서 잰 체성분이 LOOP에 연동되고, 음식 사진을 찍어 오늘 식단을 기록합니다.", 1.2],
+   ["app-02-find", "sq", "루틴 찾기", "0:24", "체형과 생활 패턴, 난이도 같은 조건으로 루틴을 찾아 내 루틴에 추가하고, 쉬는 시간과 주의 부위를 내 몸에 맞게 조정합니다.", 4.2],
+   ["app-02-adjust", "", "컨디션에 맞춰 바꾸기", "0:33", "오늘의 컨디션을 고르면 그에 맞게 루틴이 조정됩니다. 동작마다 쓰는 근육은 3D 모델을 돌려 확인합니다.", 16.67],
+   ["app-03-report", "", "운동 리포트", "1:16", "운동이 끝나면 하루, 한 주, 한 달 단위로 수행 내용과 변화를 분석해 다음 운동에서 고칠 점을 보여줍니다.", 49.2],
+   ["app-04-review", "", "운동 기록을 붙인 후기", "0:24", "별점과 후기에 실제 운동 기록을 붙여, 다른 사람이 루틴을 고르는 근거로 씁니다. 후기를 쓰면 포인트를 받습니다.", 23.0],
+   ["app-05-register", "", "루틴 등록", "0:36", "최근 90일 운동 기록으로 루틴 초안이 미리 구성됩니다. 동작 시범은 실제 운동 영상과 3D 아바타 중에서 고릅니다.", 19.33],
+   ["app-06-share", "full", "루틴 이용과 수익", "0:25", "구독자가 내 루틴으로 운동을 마칠 때마다 구독료 일부가 수익으로 쌓이는 모습을 세계 지도로 그렸습니다. 이용자 수와 금액은 예시입니다.", 12.5]]'></div>
  </section>
 
  <section id="device">
-  <div class="head"><h2 data-k="dev_t">PIT과 POD</h2><p data-k="dev_d">PIT은 곁에서 자세를 보는 로봇이고, POD는 옷에 끼우면 진동으로 알려 주는 칩입니다.</p></div>
+  <div class="head"><h2 data-k="dev_t">PIT과 POD</h2><p data-k="dev_d">PIT은 자세와 반복 횟수를 보고 화면과 음성으로 코칭하는 로봇입니다. POD은 근활성 신호를 재고 힘이 덜 들어간 부위를 진동으로 알려주는 센서로, 밴드 WEAR에 끼워 몸에 찹니다.</p></div>
   <div class="grid" data-list='[
-   ["product-pit","sq","PIT","0:12","윗면 화면과 카메라, 바퀴를 차례로 가까이 봅니다.",3.42],
-   ["product-pod","sq","POD","0:12","PIT에서 꺼낸 POD를 옷에 끼우면 불이 켜집니다.",7.2],
-   ["coach-squat","","스쿼트 코칭","0:17","스쿼트를 하는 동안 PIT 화면이 자세를 따라가며 고칠 곳을 알려 줍니다.",6.8],
-   ["coach-beach","","실시간 자세 분석","0:20","몸이 기울면 목소리와 진동으로 알려 줍니다. 스톡 영상에 PIT과 POD를 합성했습니다.",13.4]]'></div>
+   ["product-pit", "sq", "PIT", "0:12", "PIT의 윗면 화면과 카메라, 이동용 바퀴를 차례로 가까이 보여줍니다.", 3.42],
+   ["product-pod", "sq", "POD", "0:12", "PIT에서 꺼낸 POD을 WEAR에 끼우면 불이 켜집니다.", 7.2],
+   ["coach-squat", "", "스쿼트 코칭", "0:17", "스쿼트를 하는 동안 PIT이 자세를 분석해, 고칠 부위를 화면으로 알려줍니다.", 6.8],
+   ["coach-beach", "", "실시간 자세 분석", "0:20", "자세를 고쳐야 하는 순간 PIT의 음성과 POD의 진동으로 알려줍니다. 스톡 영상에 PIT과 POD을 합성했습니다.", 13.4]]'></div>
  </section>
 
  <section id="brand">
-  <div class="head"><h2 data-k="brand_t">브랜드</h2><p data-k="brand_d">PITBOT을 만든 이유와 로고, 색을 소개합니다.</p></div>
+  <div class="head"><h2 data-k="brand_t">브랜드</h2><p data-k="brand_d">PITBOT을 만든 배경과 로고, 색, 브랜드 메시지를 소개합니다.</p></div>
   <div class="grid" data-list='[
-   ["story-background","","만든 이유","0:13","다이어트 실패, 자세에 대한 확신 부족, 운동 중 부상을 차례로 보여 주고 질문을 던집니다.",2.42],
-   ["brand-system","","로고와 색","0:18","운동 기구에서 시작해 로고와 네 가지 색으로 이어집니다.",9.6],
-   ["story-type","full wide","소개 문장","0:12","어떤 운동을 할지 고민하는 순간부터 확신이 들 때까지 함께한다는 문장입니다.",7.0]]'></div>
+   ["story-background", "", "개발 배경", "0:13", "다이어트 실패, 자세에 대한 확신 부족, 운동 중 부상처럼 혼자 운동할 때 겪는 문제에서 출발합니다.", 2.42],
+   ["brand-system", "", "로고와 색", "0:18", "운동 기구의 모양에서 출발한 로고와 네 가지 브랜드 색을 소개합니다.", 9.6],
+   ["story-type", "full wide", "브랜드 메시지", "0:12", "어떤 운동을 할지 고민하는 순간부터 확신이 들 때까지 함께한다는 메시지를 담았습니다.", 7.0]]'></div>
  </section>
 </main>
 
-<footer><div class="w"><p data-k="foot">영상 속 제품과 앱은 팀이 함께 디자인했고, 영상은 제가 만들었습니다. 작동 설명 영상은 팀에서 먼저 만든 편집본을 제가 다시 편집했습니다. 화면에 나오는 이용자 수와 금액은 예시입니다. 사람이 나오는 장면 일부에는 생성형 AI와 스톡 영상을 썼습니다.</p></div></footer>
+<footer><div class="w"><p data-k="foot">영상 속 제품과 앱은 디자이너 4명이 함께 디자인했고, 영상 제작과 편집은 제가 맡았습니다. 작동 설명 영상은 팀에서 먼저 만든 편집본을 제가 다시 편집했습니다. 화면에 나오는 이용자 수와 금액은 예시입니다. 사람이 나오는 장면 일부에는 생성형 AI와 스톡 영상을 썼습니다.</p></div></footer>
 
 <dialog id="box" aria-label="크게 보기" data-k="a:box"><div class="in">
  <div class="top"><button class="ib" id="pv" aria-label="이전 영상" data-k="a:prev"><svg><use href="#l"/></svg></button><button class="ib" id="nx" aria-label="다음 영상" data-k="a:next"><svg><use href="#r"/></svg></button><button class="ib" id="cl" aria-label="닫기" autofocus data-k="a:close"><svg><use href="#x"/></svg></button></div>
@@ -212,8 +214,9 @@ dialog::backdrop{background:#101114}
 
 <script>
 (function(){
-var EN={"title": "PITBOT Films", "desc": "17 videos made to explain the PITBOT product and app for a graduation exhibition", "a:top": "Back to top of PITBOT Films", "a:nav": "Shortcuts", "nav1": "<span class=nf>How it works</span><span class=ns>Guide</span>", "nav2": "<span class=nf>LOOP app</span><span class=ns>App</span>", "nav3": "<span class=nf>PIT &amp; POD</span><span class=ns>Devices</span>", "nav4": "Brand", "h1": "PITBOT Films", "lead": "PITBOT is a workout-coaching service made of PIT, a robot that watches your form, POD, a chip that alerts you with vibration, and LOOP, an app that ties your records and routines together. These are the 17 videos made to explain the product and app at our graduation exhibition.", "a:playfilm": "Play brand film", "film_t": "Brand film", "film_d": "Someone working out alone, unsure whether their form is right, gets coached and then shares the record as a routine. Plays with sound.", "guide_t": "How it works", "guide_d": "From picking a routine in the app to working out with PIT and getting a report, in the order you would use it. A 2:38 video made for the vertical TV at the exhibition. Plays with sound.", "a:guide_zoom": "View How it works larger", "step1": "Pick a routine in the app and fit it to your body", "step2": "PIT comes over and recognizes your face", "step3": "Take out the PODs and wear them on your waist and thigh", "step4": "Set the intensity for today's workout", "step5": "If your back arches, PIT tells you by voice and vibration", "step6": "Say it felt hard during the break, and the intensity drops", "step7": "When you finish, the report is sent to the app", "loop_t": "LOOP app", "loop_d": "From before your first workout to the moment your routine sells, in the order you use the app.", "dev_t": "PIT & POD", "dev_d": "PIT is a robot that watches your form from beside you. POD is a chip you clip onto your clothes that alerts you with vibration.", "brand_t": "Brand", "brand_d": "Why we made PITBOT, and its logo and colors.", "foot": "Our team designed the products and the app shown here, and I made the videos. The How it works video is my re-edit of a cut the team made first. User counts and amounts on screen are examples. Some scenes with people use generative AI and stock footage.", "foot_ko_ui": " Videos without an English version yet show the original Korean screens.", "a:box": "Large view", "a:prev": "Previous video", "a:next": "Next video", "a:close": "Close", "zoom": "View {t} larger", "guide_short": "From picking a routine in the app to working out with PIT and getting a report."}, ENL={"app-00-intro": ["App intro", "Tap the app on the home screen and the Routine Market, Home and workout analysis screens open."], "app-01-health": ["Body and meal log", "Body composition measured on PIT moves into the app. Take a photo of your food and it is added to today's meals."], "app-02-find": ["Finding a routine", "Filter to routines from people with a body like yours, subscribe, then fit the intensity to your body."], "app-02-adjust": ["Adjusting to your condition", "Pick how you feel today and the routine changes. Rotate the 3D model to see the muscles each move uses."], "app-03-report": ["Workout report", "After a workout, see what went well and what to change next, by day, week and month."], "app-04-review": ["Reviews with real progress", "Attach your actual workout record to a star rating and review, and earn points."], "app-05-register": ["Registering a routine", "Your 90-day workout record fills in a routine draft. For the demo, choose a real video or a 3D avatar."], "app-06-share": ["Sharing a routine", "A map showing a published routine reaching people in other countries while earnings add up."], "product-pit": ["PIT", "A close look at the top screen, the camera and the wheels, one after another."], "product-pod": ["POD", "Take the POD out of PIT, clip it onto your clothes, and it lights up."], "coach-squat": ["Squat coaching", "During squats, the PIT screen follows your form and shows what to fix."], "coach-beach": ["Real-time form analysis", "When your body tilts, voice and vibration tell you. PIT and POD were composited into stock footage."], "story-background": ["Why we made it", "Failed diets, doubts about form and injuries during workouts, shown one by one, then a question."], "brand-system": ["Logo and colors", "From workout equipment to the logo and four colors."], "story-type": ["Our statement", "A line saying we stay with you from the moment you wonder which workout to do until you feel sure."]};
+var EN={"title": "PITBOT Films", "desc": "17 videos introducing how the workout coaching service PITBOT is used, its devices and its app", "a:top": "Back to top of PITBOT Films", "a:nav": "Shortcuts", "nav1": "<span class=nf>How it works</span><span class=ns>Guide</span>", "nav2": "<span class=nf>LOOP app</span><span class=ns>App</span>", "nav3": "<span class=nf>PIT &amp; POD</span><span class=ns>Devices</span>", "nav4": "Brand", "h1": "PITBOT Films", "lead": "PITBOT is a workout coaching service that combines PIT, a robot that watches your form and reps and coaches you; POD, a wearable sensor that reads muscle activation and alerts you with vibration; and LOOP, an app that analyzes your workouts and turns your records into routines. Subscribers use every routine at no extra cost, and part of the subscription fee is shared with routine creators based on how many workouts are completed with each routine. We made these 17 videos for our graduation exhibition.", "a:playfilm": "Play brand film", "film_t": "Brand film", "film_d": "Someone working out alone, unsure whether their form is right, gets coached by PIT and POD, then publishes their workout record as a routine others can follow. Each time a subscriber completes a workout with that routine, part of the subscription fee goes to its creator. Earnings shown in the film are examples.", "guide_t": "How it works", "guide_d": "From picking a routine in the app and getting PIT and POD ready, to working out with coaching and checking the report, in the order you would use it.", "a:guide_zoom": "Watch How it works in a larger player", "step1": "Enter your body data and experience to pick a routine, then adjust rest time and areas to take care of", "step2": "PIT comes over, recognizes your face and identifies you", "step3": "Clip the PODs from PIT into WEAR bands and put them on at your waist and thigh", "step4": "Choose today's workout intensity on PIT's screen to match how you feel", "step5": "If your back arches too much, PIT tells you by voice and POD by vibration", "step6": "During rest, say the set felt hard, and the rest of the workout drops one intensity level with longer breaks", "step7": "When you finish, the report is sent to LOOP for you to check in the app", "loop_t": "LOOP app", "loop_d": "From preparing, logging and analyzing your workouts to publishing your record as a routine and earning as others use it, in the order you use the app.", "dev_t": "PIT & POD", "dev_d": "PIT is a robot that watches your form and reps and coaches you on screen and by voice. POD is a sensor that reads muscle activation and alerts you with vibration where effort drops. It clips into WEAR, a band you put on.", "brand_t": "Brand", "brand_d": "Why we made PITBOT, its logo and colors, and the brand message.", "foot": "Four designers on our team designed the products and the app, and I produced and edited the videos. I re-edited the original How it works video created by the team. User counts and amounts on screen are examples. Some scenes with people use generative AI and stock footage.", "foot_ko_ui": " Videos without an English version yet show the original Korean screens.", "a:box": "Large view", "a:prev": "Previous video", "a:next": "Next video", "a:close": "Close", "zoom": "Watch {t} in a larger player", "guide_short": "From picking a routine in the app to working out with PIT and POD coaching and checking the report.", "film_m": " · With sound · Korean and English subtitles", "guide_m": "2:38 · Vertical · With sound · Korean on screen", "ko_screen": " · Korean on screen"}, ENL={"app-00-intro": ["App intro", "Shows LOOP's main screens in turn, from the Routine Market to Home and workout analysis."], "app-01-health": ["Body and meal log", "Body composition measured on PIT syncs with LOOP. Take a photo of your food to log today's meals."], "app-02-find": ["Finding a routine", "Filter routines by similar body measurements, lifestyle and difficulty, add one to your routines, then adjust rest time and areas to take care of."], "app-02-adjust": ["Adjusting your workout", "Pick how you feel today and the routine adjusts. Rotate the 3D model to see the muscles each move uses."], "app-03-report": ["Workout report", "After a workout, LOOP analyzes what you did and how you changed by day, week and month, and shows what to fix next time."], "app-04-review": ["Reviews with workout records", "Attach your actual workout record to a star rating and review so others can use it to choose a routine. Writing a review earns points."], "app-05-register": ["Registering a routine", "A routine draft is built from your last 90 days of workout data. For the demo, choose a real workout video or a 3D avatar."], "app-06-share": ["Routine use and earnings", "A world map showing earnings add up each time subscribers complete a workout with your routine. User counts and amounts are examples."], "product-pit": ["PIT", "A close look at PIT's top screen, camera and wheels, one after another."], "product-pod": ["POD", "Take a POD out of PIT, clip it into WEAR, and it lights up."], "coach-squat": ["Squat coaching", "During squats, PIT analyzes your form and shows on screen which part to fix."], "coach-beach": ["Real-time form analysis", "When your form needs correcting, PIT tells you by voice and POD by vibration. PIT and POD were composited into stock footage."], "story-background": ["Background", "Failed diets, doubts about form and injuries: the problems of working out alone that PITBOT starts from."], "brand-system": ["Logo and colors", "A logo drawn from the shape of workout equipment, and four brand colors."], "story-type": ["Brand message", "A message that PITBOT stays with you from wondering which workout to do until you feel sure."]};
 var EN_VIDEOS=['story-background','story-type'];
+var NO_TEXT=['product-pit','brand-system'];   // 화면에 한국어 글자가 없는 영상: 영문 페이지에서 언어 표시를 달지 않음
 var KO={},KOA={};
 document.querySelectorAll('[data-k]').forEach(function(el){var k=el.getAttribute('data-k');if(k.indexOf('a:')===0)KO[k]=el.getAttribute('aria-label');else KO[k]=el.textContent});
 KO.title=document.title;KO.desc=document.querySelector('meta[name=description]').content;
@@ -225,7 +228,7 @@ var calm=matchMedia('(prefers-reduced-motion:reduce)').matches||(navigator.conne
 var all=[];
 (function(){
   var g=document.getElementById('device-guide'),b=g.querySelector('.v'),v=b.querySelector('video');v.muted=true;
-  all.push({id:'device-guide',t:'작동 설명',d:'앱에서 루틴을 고르고 PIT과 운동한 뒤 리포트를 받기까지 담았습니다.',kt:'작동 설명',kd:'앱에서 루틴을 고르고 PIT과 운동한 뒤 리포트를 받기까지 담았습니다.',p:28.9,v:v,b:b});
+  all.push({id:'device-guide',t:'작동 설명',d:'앱에서 루틴을 고르고 PIT과 POD으로 코칭을 받으며 운동한 뒤 리포트를 확인하기까지 담았습니다.',kt:'작동 설명',kd:'앱에서 루틴을 고르고 PIT과 POD으로 코칭을 받으며 운동한 뒤 리포트를 확인하기까지 담았습니다.',p:28.9,v:v,b:b});
   b.addEventListener('click',function(){open(0)});
   g.querySelectorAll('[data-t]').forEach(function(x){x.addEventListener('click',function(){open(0,+x.dataset.t)})});
   if(calm)b.classList.add('still');
@@ -234,12 +237,12 @@ document.querySelectorAll('[data-list]').forEach(function(g){
   JSON.parse(g.getAttribute('data-list')).forEach(function(r){
     var f=document.createElement('figure'),id=r[0],c=r[1],s=r[3].split(':');
     f.id=id;if(/full/.test(c))f.className='full';
-    f.innerHTML='<button class="v '+(/sq/.test(c)?'sq':/wide/.test(c)?'wide':'')+'"><video muted loop playsinline preload="none" tabindex="-1" poster="poster/'+id+'.jpg"></video><span class="go"><svg><use href="#play"/></svg></span><span class="zoom"><svg><use href="#zoom"/></svg></span></button><figcaption><h3></h3><time></time><p></p></figcaption>';
+    f.innerHTML='<button class="v '+(/sq/.test(c)?'sq':/wide/.test(c)?'wide':'')+'"><video muted loop playsinline preload="none" tabindex="-1" poster="poster/'+id+'.jpg"></video><span class="go"><svg><use href="#play"/></svg></span><span class="zoom"><svg><use href="#zoom"/></svg></span></button><figcaption><h3></h3><span class="mt"><time></time><span class="lg"></span></span><p></p></figcaption>';
     f.querySelector('h3').textContent=r[2];f.querySelector('p').textContent=r[4];
     var t=f.querySelector('time');t.textContent=r[3];t.dateTime='PT'+(+s[0])+'M'+(+s[1])+'S';
     var b=f.querySelector('button'),v=f.querySelector('video');v.muted=true;
     b.setAttribute('aria-label',r[2]+' 크게 보기');
-    var k=all.length;all.push({id:id,t:r[2],d:r[4],kt:r[2],kd:r[4],p:r[5]||0,v:v,b:b,h:f.querySelector('h3'),q:f.querySelector('p')});
+    var k=all.length;all.push({id:id,t:r[2],d:r[4],kt:r[2],kd:r[4],p:r[5]||0,v:v,b:b,h:f.querySelector('h3'),q:f.querySelector('p'),lg:f.querySelector('.lg')});
     b.addEventListener('click',function(){open(k)});
     if(calm)b.classList.add('still');
     g.appendChild(f);
@@ -248,9 +251,9 @@ document.querySelectorAll('[data-list]').forEach(function(g){
 function load(a){var v=a.v;if(v.getAttribute('src'))return;v.addEventListener('loadedmetadata',function(){v.currentTime=a.p},{once:true});v.preload='auto';v.src=vurl(a.id,1);a.lsrc=LANG}
 var box=document.getElementById('box'),bv=document.getElementById('bv'),now=-1;
 if(!calm&&'IntersectionObserver' in window){
-  var near=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var a=all[+e.target.dataset.k];load(a);near.unobserve(e.target)}})},{rootMargin:'500px 0px'});
-  var see=new IntersectionObserver(function(es){es.forEach(function(e){var a=all[+e.target.dataset.k];a.on=e.intersectionRatio>=.5;sync(a)})},{threshold:[0,.5]});
-  all.forEach(function(a,k){a.b.dataset.k=k;near.observe(a.b);see.observe(a.b)});
+  var near=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var a=all[+e.target.dataset.i];load(a);near.unobserve(e.target)}})},{rootMargin:'500px 0px'});
+  var see=new IntersectionObserver(function(es){es.forEach(function(e){var a=all[+e.target.dataset.i];a.on=e.intersectionRatio>=.5;sync(a)})},{threshold:[0,.5]});
+  all.forEach(function(a,k){a.b.dataset.i=k;near.observe(a.b);see.observe(a.b)});
 }
 function sync(a){
   if(a.on&&!box.open&&!document.hidden){load(a);var p=a.v.play();if(p&&p.catch)p.then(function(){a.b.classList.remove('still')}).catch(function(e){if(e.name==='NotAllowedError')a.b.classList.add('still')})}
@@ -282,7 +285,7 @@ function apply(l){
   document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});
   all.forEach(function(a){
     if(a.id==='device-guide'){a.t=en?EN.guide_t:a.kt;a.d=en?EN.guide_short:a.kd}
-    else{var e=ENL[a.id];a.t=en&&e?e[0]:a.kt;a.d=en&&e?e[1]:a.kd;a.h.textContent=a.t;a.q.textContent=a.d;a.b.setAttribute('aria-label',en?EN.zoom.replace('{t}',a.t):a.t+' 크게 보기')}
+    else{var e=ENL[a.id];a.t=en&&e?e[0]:a.kt;a.d=en&&e?e[1]:a.kd;a.h.textContent=a.t;a.q.textContent=a.d;a.lg.textContent=en&&NO_TEXT.indexOf(a.id)<0&&EN_VIDEOS.indexOf(a.id)<0?EN.ko_screen:'';a.b.setAttribute('aria-label',en?EN.zoom.replace('{t}',a.t):a.t+' 크게 보기')}
     a.v.poster=purl(a.id);
     if(a.v.getAttribute('src')&&a.lsrc!==l&&EN_VIDEOS.indexOf(a.id)>=0){var on=!a.v.paused,ct=a.v.currentTime;a.v.src=vurl(a.id,1);a.lsrc=l;a.v.addEventListener('loadedmetadata',function(){try{a.v.currentTime=ct}catch(e){}},{once:true});if(on){var p=a.v.play();if(p&&p.catch)p.catch(function(){})}}
   });
